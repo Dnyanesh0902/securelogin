@@ -23,31 +23,7 @@ export class LoginComponent {
 
   constructor(private firebase: FirebaseService) {}
 
-  // async login() {
 
-  //   console.log("Login clicked");
-
-  //   if (this.timerRunning) return;
-
-  //   if (this.email === "admin@test.com" && this.password === "123456") {
-
-  //     alert("Login Success");
-  //     this.attempts = 0;
-
-  //   } else {
-
-  //     this.attempts++;
-  //     console.log("Attempts:", this.attempts);
-
-  //     // Firebase ला send
-  //     await this.sendFailedLogin();
-
-  //     if (this.attempts >= 3) {
-  //       this.startTimer();
-  //     }
-
-  //   }
-  // }
 async login() {
 
   console.log("Login clicked");
@@ -74,20 +50,6 @@ async login() {
   }
 
 }
-  // else {
-
-  //   this.attempts++;
-  //   console.log("Attempts:", this.attempts);
-
-  //   // ⭐ Timer check आधी करा
-  //   if (this.attempts >= 3) {
-  //     this.startTimer();
-  //   }
-
-  //   // Firebase send (async)
-  //   this.sendFailedLogin();
-
-  // }
 
 }
   startTimer() {
