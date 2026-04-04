@@ -85,11 +85,11 @@ async login() {
       const browser = navigator.userAgent;
 
       const data = {
-        email: this.email,
+        // email: this.email,
         ip: ipData.ip,
-        browser: browser,
+        // browser: browser,
         attempt: this.attempts,
-        time: new Date()
+         time: new Date()
       };
 
       await this.firebase.saveFailedLogin(data);
